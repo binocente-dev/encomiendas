@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Entornos (nunca se suben a GitHub)
+.env
+.env.local
+.env.*.local
+
+# Archivos generados
+postman/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Cobertura de tests
+coverage/
